@@ -8,6 +8,39 @@
 body {
   background: #fff;
 }
+/* .container{
+  max-width: 1300px;
+  width: 100%;
+  margin: auto;
+}
+
+.navbar__card h2{
+  font-family: Codigra;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25.15px;
+  line-height: 25.15px;
+  letter-spacing: 0%;
+  color: #9a7bb5;
+}
+.navbar__card p{
+font-family: DM Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+
+}
+
+.navbar__icons{
+  width: 180;
+  height: 28;
+  top: 7px;
+  opacity: 1;
+  gap: 24px; */
+
+
 
 .hero {
   display: flex;
